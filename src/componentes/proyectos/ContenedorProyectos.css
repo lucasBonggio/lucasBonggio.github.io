@@ -1,0 +1,26 @@
+.contenedor-proyectos{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    border: 1px solid var(--primary-100);
+    border-radius: 8px;
+    padding: 30px;
+    background-color: var(--background-color);
+    justify-content: center;
+    text-align: center;
+    transition: border .2s;
+    grid-column: span 3;
+    grid-row: span 2;
+    min-width: 0;
+}
+
+.contenedor-proyectos:hover{
+    border: 1px solid var(--primary-500);
+}
+
+.proyectos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 180px; /* 👈 clave */
+    gap: 12px;
+}

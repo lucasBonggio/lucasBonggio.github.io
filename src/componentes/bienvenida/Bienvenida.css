@@ -1,0 +1,113 @@
+.contenedor-bienvenida {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 64px;
+    padding: var(--space-xl);
+
+    border: 1px solid var(--primary-100);
+    border-radius: var(--radius-md);
+
+    background: var(--background-color);
+    color: white;
+
+    cursor: default;
+
+    grid-column: span 3;
+    grid-row: span 2;
+
+    transition: 
+        border var(--transition-fast),
+        background var(--transition-base);
+}
+
+.contenedor-bienvenida:hover {
+    border-color: var(--primary-500);
+}
+
+
+.contenedor-saludo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.contenedor-saludo p {
+    line-height: 1.6;
+    max-width: 680px;
+}
+
+.contenedor-links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+
+.boton {
+    position: relative;
+    overflow: hidden; 
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px;
+    border-radius: var(--radius-md);
+
+    border: 1px solid var(--primary-500);
+    background: var(--background-color);
+
+    color: white;
+    cursor: pointer;
+
+    z-index: 0;
+
+    transition: 
+        border var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.boton::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        var(--primary-900),
+        transparent
+    );
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+
+    z-index: -1;
+}
+
+.boton:hover::before {
+    opacity: 1;
+}
+
+.boton-contacto {
+    padding: 0 20px;
+    height: 63px;
+    font-size: .7rem;
+}
+
+
+.img-link {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+
+.icono-persona {
+    width: 244px;
+    max-width: 100%;
+    height: auto;
+    flex-shrink: 0;
+}

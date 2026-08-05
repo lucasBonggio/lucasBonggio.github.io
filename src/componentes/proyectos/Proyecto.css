@@ -1,0 +1,74 @@
+.contenedor-proyecto{
+    display: flex;
+    flex-direction: row;
+    border: 1px solid var(--primary-100);
+    border-radius: 8px;
+    padding: 35px;
+    justify-content: space-between;
+    align-items: center;
+    width:auto;
+    color: white;
+    gap: 50px;
+    position: relative;
+    transition: border .2s;
+    background: var(--background-color);
+    cursor: pointer;
+}
+.contenedor-proyecto > * {
+    position: relative;
+    z-index: 1;
+}
+
+.contenedor-proyecto::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        var(--primary-900),
+        transparent
+    );
+
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+
+.contenedor-proyecto:hover::before {
+    opacity: 1;
+}
+
+.contenedor-proyecto:hover{
+    border: 1px solid var(--primary-500);
+}
+
+.contenedor-info{
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    text-align: left;
+}
+
+.contenedor-info p {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.contenedor-proyecto:hover .contenedor-info p{
+    opacity: 1;
+}
+
+.logo-repo {
+    width: 45px;
+    color: white;
+    transition: color 0.3s;
+}
+
+.logo-repo path {
+    fill: currentColor;
+}
+
+.logo-repo:hover {
+    color: var(--primary-500);
+}
